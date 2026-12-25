@@ -1,6 +1,11 @@
 # Bash 2048
 
-A simple terminal-based version of the classic **2048** game built entirely in **Bash**. This project was created to explore game development and state management using shell scripting while keeping the gameplay experience similar to the original 2048.
+A simple terminal-based version of the classic **2048** game built entirely in **Bash**. I started from an existing open-source version and modified it for my Unix Systems class at IUP (Fall 2026).
+
+## What I changed
+
+* **Scoring:** merged tiles now award double points (`T2048.sh`)
+* **Login message:** my `.bashrc` shows the local weather when I log in
 
 ## Features
 
@@ -17,14 +22,14 @@ A simple terminal-based version of the classic **2048** game built entirely in *
 Make the script executable and run it:
 
 ```bash id="7t2l1o"
-chmod +x bash2048.sh
-./bash2048.sh
+chmod +x T2048.sh
+./T2048.sh
 ```
 
 Or simply:
 
 ```bash id="b4qqzu"
-bash bash2048.sh
+bash T2048.sh
 ```
 
 ## Controls
@@ -41,25 +46,25 @@ bash bash2048.sh
 Run with a larger board:
 
 ```bash id="7c7e85"
-./bash2048.sh -b 5
+./T2048.sh -b 5
 ```
 
 Change the winning tile:
 
 ```bash id="ql0x5e"
-./bash2048.sh -t 4096
+./T2048.sh -t 4096
 ```
 
 Reload a saved game:
 
 ```bash id="a14kve"
-./bash2048.sh -r
+./T2048.sh -r
 ```
 
 View all available options:
 
 ```bash id="p6n0t4"
-./bash2048.sh -h
+./T2048.sh -h
 ```
 
 ## Implementation Details
@@ -74,6 +79,8 @@ The game uses Bash arrays to store the board state and implements the complete 2
 
 The project also includes atomic save operations to prevent save-file corruption and supports configurable gameplay settings through command-line arguments.
 
-## Author
+## Credits
 
-**Raithu Reddy**
+* Original game: [bash2048 by mydzor](https://github.com/mydzor/bash2048) (license in `LICENSE-bash2048`)
+* Version I started from: Raithu Reddy
+* Changes listed above: Zachary Jordan
